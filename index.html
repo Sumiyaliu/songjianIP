@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>松见 · 创始人 IP 打造方案</title>
+<style>
+  :root{
+    --ink:#15242F;
+    --ink-2:#3F5260;
+    --ink-3:#6B7C88;
+    --teal:#0E6B6B;
+    --teal-deep:#0B4E50;
+    --teal-dark:#0A3638;
+    --tint:#EBF3F3;
+    --tint-2:#F6FAFA;
+    --line:#D3E1E1;
+    --amber:#A8721F;
+    --amber-bg:#FCF6EA;
+    --amber-line:#E3C68E;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{background:#fff;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    width:1600px;
+    padding:54px 64px 46px;
+    background:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  /* ---------- header ---------- */
+  header{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;}
+  .eyebrow{
+    font-size:13px;letter-spacing:3px;color:var(--teal);font-weight:700;margin-bottom:14px;
+  }
+  h1{font-size:44px;line-height:1.18;letter-spacing:1px;font-weight:700;color:var(--ink);}
+  .sub{margin-top:14px;font-size:16.5px;line-height:1.7;color:var(--ink-2);max-width:900px;}
+  .head-right{text-align:right;flex:none;padding-bottom:4px;}
+  .studio{font-size:16px;font-weight:700;color:var(--ink);letter-spacing:1.5px;}
+  .studio-en{font-size:10.5px;letter-spacing:2.2px;color:var(--ink-3);margin-top:6px;font-weight:600;}
+  .ver{font-size:12.5px;color:var(--ink-3);margin-top:14px;letter-spacing:.5px;}
+  .rule{height:3px;background:var(--teal);margin:26px 0 0;border-radius:2px;}
+
+
+  /* ---------- v7: goal statement ---------- */
+  .promise{
+    margin-top:18px;display:flex;align-items:center;gap:22px;
+    background:linear-gradient(100deg,#0A3A3C 0%,#0C5557 55%,#0E6B6B 100%);
+    border-radius:12px;padding:16px 26px;color:#fff;box-shadow:0 12px 26px rgba(10,54,56,.2);
+  }
+  .promise .p-goal{flex:none;}
+  .promise .p-goal span{display:block;font-size:11px;letter-spacing:2.5px;font-weight:800;color:#8FD3CF;margin-bottom:4px;}
+  .promise .p-goal strong{font-size:24px;font-weight:800;letter-spacing:1px;white-space:nowrap;}
+  .promise .p-div{flex:none;width:1px;align-self:stretch;background:rgba(255,255,255,.24);}
+  .promise .p-text{font-size:15px;line-height:1.7;color:rgba(255,255,255,.93);font-weight:600;letter-spacing:.3px;}
+  .promise .p-text b{color:#fff;font-weight:800;}
+
+  /* ---------- start: founder survey ---------- */
+  .start-card{
+    margin-top:18px;background:linear-gradient(120deg,#0B4446 0%,#0E6B6B 100%);border-radius:12px;
+    padding:18px 24px;display:flex;align-items:center;gap:24px;color:#fff;
+    box-shadow:0 12px 26px rgba(10,54,56,.2);
+  }
+  .start-left{flex:1;min-width:0;}
+  .start-head{display:flex;align-items:center;gap:14px;margin-bottom:8px;}
+  .s-tag{
+    display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:2px;color:#9FE0DC;
+    background:rgba(255,255,255,.12);border-radius:5px;padding:4px 10px;flex:none;
+  }
+  .start-left h3{font-size:24px;font-weight:800;letter-spacing:1.2px;color:#fff;line-height:1.3;}
+  .start-left p{font-size:13.5px;line-height:1.68;color:rgba(255,255,255,.87);}
+  .start-link{
+    flex:none;display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.14);
+    border:1.5px solid rgba(255,255,255,.36);border-radius:9px;padding:10px 16px;font-size:14px;
+    font-weight:700;letter-spacing:.2px;color:#fff;text-decoration:none;white-space:nowrap;
+  }
+  .start-link:hover{background:rgba(255,255,255,.24);}
+  .start-link .lk{font-size:12px;font-weight:800;letter-spacing:1.5px;color:#9FE0DC;}
+  .start-qr{flex:none;text-align:center;}
+  .start-qr a{display:block;background:#fff;border-radius:10px;padding:7px;line-height:0;}
+  .start-qr img{display:block;width:112px;height:112px;}
+  .start-qr .cap{margin-top:6px;font-size:12px;font-weight:700;letter-spacing:1px;color:rgba(255,255,255,.86);}
+
+  /* ---------- entry strip ---------- */
+  .entry{
+    margin-top:20px;display:flex;align-items:center;gap:14px;
+    background:var(--tint-2);border:1px solid var(--line);border-radius:9px;
+    padding:11px 20px;font-size:14.5px;color:var(--ink-2);font-weight:600;
+  }
+  .entry-tag{
+    background:var(--teal);color:#fff;font-size:13px;font-weight:700;letter-spacing:1.5px;
+    padding:5px 13px;border-radius:5px;flex:none;
+  }
+  .entry .mini-arrow{width:30px;height:16px;flex:none;}
+  .entry .spacer{flex:1;}
+  .entry .entry-note{font-size:12.5px;color:var(--ink-3);font-weight:500;letter-spacing:.3px;}
+
+  /* ---------- phase heads ---------- */
+  .phase{margin-top:24px;}
+  .phase-head{display:flex;align-items:baseline;gap:14px;margin-bottom:14px;}
+  .phase-tag{
+    font-size:12px;font-weight:800;letter-spacing:2px;color:var(--teal);
+    background:var(--tint);border-radius:4px;padding:4px 10px;position:relative;top:-2px;
+  }
+  .phase-head h2{font-size:23px;font-weight:700;letter-spacing:1px;color:var(--ink);}
+  .phase-sub{font-size:14px;color:var(--ink-3);letter-spacing:.4px;}
+
+  /* ---------- arrows ---------- */
+  .arrow{flex:none;display:flex;align-items:center;justify-content:center;}
+  .arrow svg{display:block;}
+
+  /* ---------- phase 1 cards ---------- */
+  .cards-a{display:flex;align-items:stretch;}
+  .card{
+    flex:1;min-width:0;background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);
+    border-radius:10px;padding:20px 24px 18px;display:flex;flex-direction:column;
+    box-shadow:0 10px 26px rgba(11,64,66,.06);
+  }
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px;}
+  .card-no{font-size:13px;font-weight:800;letter-spacing:1.5px;color:var(--teal);}
+  .pill{
+    font-size:12px;font-weight:700;letter-spacing:.5px;padding:4px 11px;border-radius:20px;
+    background:var(--tint);color:var(--teal-deep);white-space:nowrap;
+  }
+  .pill.amber{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-line);}
+  .card h3{font-size:22px;font-weight:700;letter-spacing:.6px;margin-bottom:9px;color:var(--ink);}
+  .card p.desc{font-size:14px;line-height:1.7;color:var(--ink-2);}
+  .card ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:7px;}
+  .card li{font-size:13.5px;line-height:1.55;color:var(--ink-2);padding-left:16px;position:relative;}
+  .card li::before{
+    content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;
+    background:var(--teal);opacity:.75;
+  }
+  .out{
+    margin-top:auto;background:var(--tint);border-radius:7px;padding:10px 13px 11px;
+    border-left:3px solid var(--teal);
+  }
+  .out .out-label{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--teal);margin-bottom:3px;}
+  .out .out-text{font-size:14px;font-weight:700;color:var(--ink);line-height:1.45;}
+
+  /* loop box inside card 2 */
+  .loop{
+    margin-top:13px;background:var(--amber-bg);border:1px dashed var(--amber-line);
+    border-radius:8px;padding:11px 13px 12px;
+  }
+  .loop-head{display:flex;align-items:center;gap:8px;margin-bottom:5px;}
+  .loop-badge{
+    font-size:11.5px;font-weight:800;color:#fff;background:var(--amber);border-radius:4px;
+    padding:3px 8px;letter-spacing:.8px;flex:none;
+  }
+  .loop-title{font-size:13.5px;font-weight:700;color:#6E4A12;}
+  .loop-text{font-size:13px;line-height:1.6;color:#7A551B;}
+
+  /* ---------- phase 2 panel ---------- */
+  .panel{
+    background:var(--tint-2);border:1px solid var(--line);border-radius:12px;padding:22px 26px 24px;
+  }
+  .steps-b{display:flex;align-items:stretch;}
+  .mini{
+    flex:1;min-width:0;background:#fff;border:1px solid var(--line);border-radius:9px;
+    padding:16px 16px 17px;position:relative;
+    box-shadow:0 6px 16px rgba(11,64,66,.05);
+  }
+  .mini .m-no{
+    width:26px;height:26px;border-radius:50%;background:var(--tint);color:var(--teal-deep);
+    font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:11px;
+  }
+  .mini h3{font-size:19px;font-weight:700;letter-spacing:.5px;margin-bottom:7px;}
+  .mini p{font-size:13px;line-height:1.65;color:var(--ink-2);}
+  .mini.go{
+    background:var(--teal);border-color:var(--teal);color:#fff;
+    box-shadow:0 10px 22px rgba(14,107,107,.28);
+  }
+  .mini.go .m-no{background:rgba(255,255,255,.18);color:#fff;}
+  .mini.go h3{color:#fff;}
+  .mini.go p{color:rgba(255,255,255,.86);}
+  .go-badge{
+    position:absolute;top:-10px;right:12px;background:#fff;color:var(--teal);font-size:11px;
+    font-weight:800;letter-spacing:1.5px;padding:3px 9px;border-radius:20px;border:1px solid var(--teal);
+  }
+
+
+  /* ---------- phase 3 channel cards ---------- */
+  .cards-c{display:flex;gap:24px;align-items:stretch;}
+  .card.chan{
+    background:linear-gradient(180deg,#F3F9F9 0%,#FFFFFF 62%);
+    border-top-color:var(--teal-deep);
+  }
+  .chan .pill.dark{background:var(--teal-deep);color:#fff;}
+  .chan .out{margin-top:20px;}
+  .chan .kv{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+  .chan .kv span{
+    font-size:12.5px;font-weight:700;color:var(--teal-deep);background:#fff;
+    border:1px solid var(--line);border-radius:20px;padding:4px 12px;letter-spacing:.4px;
+  }
+
+  /* ---------- v6: gate / optional path / 6-step panel ---------- */
+  .gate{
+    margin-top:10px;display:flex;align-items:center;gap:8px;background:var(--tint);
+    border-radius:7px;padding:8px 12px;font-size:13px;font-weight:700;color:var(--teal-deep);line-height:1.45;
+  }
+  .gate i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--teal);display:inline-block;}
+  .opt-tag{
+    font-size:12px;font-weight:800;letter-spacing:1.5px;color:var(--amber);background:var(--amber-bg);
+    border:1px solid var(--amber-line);padding:3px 11px;border-radius:20px;white-space:nowrap;position:relative;top:-2px;
+  }
+  .skip-note{
+    margin-top:14px;display:flex;align-items:center;gap:12px;background:var(--tint-2);
+    border:1.5px dashed #BFD6D6;border-radius:10px;padding:11px 16px;font-size:13.5px;line-height:1.55;color:var(--ink-2);
+  }
+  .skip-tag{
+    flex:none;background:var(--teal-deep);color:#fff;font-size:12px;font-weight:800;letter-spacing:1.5px;
+    border-radius:5px;padding:4px 11px;
+  }
+  .steps-b .mini{padding:14px 14px 15px;}
+  .steps-b .mini h3{font-size:17.5px;letter-spacing:.2px;}
+  .steps-b .mini p{font-size:12.5px;line-height:1.6;}
+  .steps-b .mini .m-no{margin-bottom:9px;}
+  .steps-b .arrow svg{width:26px;}
+
+  /* ---------- phase 3 result band ---------- */
+  .result{
+    background:linear-gradient(90deg,#0A3A3C 0%,#0D5255 55%,#0E6B6B 100%);
+    border-radius:12px;padding:22px 30px;display:flex;align-items:center;gap:22px;color:#fff;
+    box-shadow:0 14px 30px rgba(10,54,56,.25);
+  }
+  .result-left{flex:none;width:290px;}
+  .result-left .r-tag{font-size:11.5px;letter-spacing:2.5px;font-weight:800;color:#8FD3CF;margin-bottom:7px;}
+  .result-left h2{font-size:22px;font-weight:700;letter-spacing:1px;color:#fff;}
+  .result-left p{font-size:13px;color:rgba(255,255,255,.72);margin-top:6px;line-height:1.5;}
+  .result-flow{display:flex;align-items:center;gap:12px;flex:none;}
+  .r-chip{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:8px;
+    padding:11px 16px;font-size:14.5px;font-weight:700;white-space:nowrap;letter-spacing:.5px;
+  }
+  .r-chip small{display:block;font-size:11.5px;font-weight:500;color:rgba(255,255,255,.68);margin-top:3px;letter-spacing:.3px;}
+  .result-divider{width:1px;align-self:stretch;background:rgba(255,255,255,.22);margin:2px 4px;}
+  .share-wrap{display:flex;align-items:center;gap:12px;flex:1;justify-content:flex-end;}
+  .share-label{font-size:12.5px;color:#9FE0DC;font-weight:700;letter-spacing:1px;line-height:1.5;flex:none;text-align:right;}
+  .share{
+    background:#fff;color:var(--teal-deep);border-radius:9px;padding:11px 20px;text-align:center;
+    min-width:132px;box-shadow:0 6px 16px rgba(0,0,0,.14);
+  }
+  .share .s-name{font-size:16.5px;font-weight:800;letter-spacing:.6px;}
+  .share .s-sub{font-size:11.5px;color:var(--ink-3);margin-top:3px;letter-spacing:.3px;font-weight:600;}
+  .share-block{flex:1;min-width:0;display:flex;flex-direction:column;gap:9px;}
+  .share-block .share-wrap{flex:none;justify-content:flex-end;}
+  .gsv-mini{display:flex;align-items:center;gap:10px;background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:8px;padding:8px 12px;}
+  .gsv-mini .gm-tag{flex:none;font-size:12.5px;font-weight:800;color:#fff;background:var(--amber);border-radius:5px;padding:3px 8px;letter-spacing:.5px;white-space:nowrap;}
+  .gsv-mini .gm-txt{font-size:11.5px;line-height:1.55;color:#8A5A12;letter-spacing:.2px;}
+  .gsv-mini .gm-txt b{font-weight:800;}
+
+  /* ---------- v8: package ---------- */
+  .pkg-grid{display:flex;gap:22px;align-items:stretch;}
+  .pkg-main{flex:1.62;background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:18px 22px 16px;box-shadow:0 10px 26px rgba(11,64,66,.06);}
+  .pkg-top{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:12px;}
+  .pkg-name{font-size:21px;font-weight:800;color:var(--ink);letter-spacing:.5px;white-space:nowrap;}
+  .pkg-name span{font-size:26px;font-weight:800;color:var(--teal);margin-left:10px;letter-spacing:.5px;}
+  .pkg-market{font-size:12.5px;color:var(--ink-3);font-weight:600;}
+  .pkg-market s{color:#9AAAB4;}
+  .pkg-market b{color:var(--amber);font-size:14px;font-weight:800;}
+  .pkg-items{display:flex;flex-direction:column;gap:9px;}
+  .pi{display:flex;gap:12px;align-items:flex-start;}
+  .pi-no{flex:none;width:28px;height:28px;border-radius:7px;background:var(--tint);color:var(--teal-deep);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+  .pi-title{font-size:15px;font-weight:800;color:var(--ink);line-height:1.4;}
+  .pi-val{display:inline-block;font-size:11px;font-weight:800;color:var(--amber);background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:4px;padding:1px 7px;margin-left:8px;vertical-align:2px;white-space:nowrap;}
+  .pi-desc{font-size:13px;color:var(--ink-2);line-height:1.5;margin-top:2px;}
+  .pkg-total{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--ink-2);}
+  .pkg-total b{color:var(--teal);font-weight:800;font-size:15px;}
+
+  .pkg-side{flex:1;background:linear-gradient(160deg,#0B4446 0%,#0E6B6B 100%);border-radius:10px;padding:18px 20px 16px;color:#fff;box-shadow:0 14px 30px rgba(10,54,56,.22);display:flex;flex-direction:column;}
+  .g-head{display:flex;align-items:center;gap:10px;}
+  .g-badge{background:var(--amber);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:1px;border-radius:5px;padding:3px 9px;white-space:nowrap;}
+  .g-head b{font-size:22px;font-weight:800;letter-spacing:1.5px;}
+  .g-quote{margin-top:6px;font-size:13px;font-weight:700;color:#FFE2B0;letter-spacing:.3px;}
+  .g-kpi{display:flex;gap:8px;margin-top:12px;}
+  .g-kpi div{flex:1;background:rgba(255,255,255,.1);border-radius:8px;padding:8px 6px;text-align:center;}
+  .g-kpi span{display:block;font-size:11px;color:rgba(255,255,255,.68);letter-spacing:1px;}
+  .g-kpi b{display:block;font-size:16px;font-weight:800;margin-top:2px;letter-spacing:.3px;white-space:nowrap;}
+  .g-tiers{display:flex;flex-direction:column;gap:6px;margin-top:12px;}
+  .tier{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.1);border-radius:7px;padding:7px 12px;font-size:13px;font-weight:600;color:rgba(255,255,255,.9);}
+  .tier b{font-weight:800;font-size:14.5px;color:#fff;}
+  .tier.full{background:#fff;color:var(--teal-deep);}
+  .tier.full b{color:var(--teal);}
+  .g-note{margin-top:11px;font-size:12px;color:rgba(255,255,255,.74);line-height:1.5;}
+  .g-gain{margin-top:11px;display:flex;gap:8px;align-items:flex-start;background:#FCF6EA;border:1px solid #E3C68E;border-radius:8px;padding:9px 11px;color:#6E4A12;font-size:12.5px;font-weight:600;line-height:1.55;}
+  .g-gain .gg-tag{flex:none;background:#A8721F;color:#fff;font-size:11px;font-weight:800;letter-spacing:.5px;border-radius:4px;padding:2px 7px;margin-top:1px;white-space:nowrap;}
+  .g-gain b{font-weight:800;color:#8A5A12;}
+  .addon{margin-top:14px;display:flex;align-items:center;gap:10px;background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:9px;padding:10px 16px;font-size:13.5px;color:#6E4A12;line-height:1.5;}
+  .addon-tag{flex:none;background:var(--amber);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:1px;border-radius:4px;padding:3px 8px;}
+  .addon b{font-weight:800;color:#8A5A12;}
+
+  /* ---------- v9: sincerity ---------- */
+  .sincerity{
+    margin-top:12px;display:flex;align-items:center;gap:12px;background:var(--tint);
+    border-radius:9px;padding:10px 16px;font-size:13px;line-height:1.55;color:var(--teal-deep);font-weight:600;
+  }
+  .sin-tag{
+    flex:none;background:var(--teal);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:1.5px;
+    border-radius:5px;padding:3px 9px;white-space:nowrap;
+  }
+
+  /* ---------- fee rail ---------- */
+  .fee{margin-top:26px;}
+  .fee-title{
+    display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:800;letter-spacing:2.5px;color:var(--teal);
+    margin-bottom:8px;
+  }
+  .fee-title::after{content:"";flex:1;height:1px;background:var(--line);}
+  .rail{position:relative;padding-top:6px;}
+  .rail-line{
+    position:absolute;left:20px;right:20px;top:26px;height:0;border-top:2px dashed #B9CFCF;
+  }
+  .rail-line .fill{
+    position:absolute;left:0;top:-2px;height:2px;width:46%;
+    background:linear-gradient(90deg,var(--teal) 0%,var(--teal) 70%,rgba(14,107,107,0) 100%);
+    opacity:.75;
+  }
+  .rail-mid{
+    position:absolute;left:50%;top:15px;transform:translateX(-50%);
+    background:#fff;padding:0 18px;font-size:12.5px;line-height:22px;color:var(--ink-3);
+    letter-spacing:1.5px;font-weight:600;white-space:nowrap;z-index:3;
+  }
+  .rail-inner{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:60px;}
+  .node{width:468px;position:relative;z-index:2;}
+  .node.left{text-align:left;}
+  .node.right{text-align:right;}
+  .dot{
+    width:40px;height:40px;border-radius:50%;background:var(--teal);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;
+    box-shadow:0 0 0 6px #fff, 0 0 0 7px var(--line);
+  }
+  .node.right .dot{margin-left:auto;background:#fff;color:var(--teal);border:2px solid var(--teal);}
+  .node .n-title{font-size:16.5px;font-weight:800;color:var(--ink);margin-top:14px;letter-spacing:.5px;}
+  .node .n-text{font-size:13.5px;line-height:1.65;color:var(--ink-2);margin-top:5px;}
+  .node .n-tag{
+    display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.6px;
+    padding:2px 9px;border-radius:4px;margin-bottom:7px;
+  }
+  .node.left .n-tag{background:var(--tint);color:var(--teal-deep);}
+  .node.right .n-tag{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-line);}
+  .rail-gap{flex:1;height:10px;}
+
+  /* ---------- footnote ---------- */
+  .footnote{
+    margin-top:18px;padding-top:14px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink-3);letter-spacing:.3px;
+  }
+  .footnote b{color:var(--ink-2);font-weight:600;}
+  .footnote span:first-child{flex:1;}
+  .footnote span:last-child{flex:none;white-space:nowrap;margin-left:24px;}
+  .tagline{margin-top:10px;font-size:30px;font-weight:800;letter-spacing:1.2px;color:var(--teal);line-height:1.35;}
+</style>
+</head>
+<body>
+<div class="page" id="page">
+
+  <!-- HEADER -->
+  <header>
+    <div class="head-left">
+      <div class="eyebrow">FOUNDER IP · SERVICE</div>
+      <h1>松见 · 创始人 IP 打造服务</h1>
+      <div class="tagline">让人记住创始人，也读懂他带领的企业</div>
+      <p class="sub">通过初步评估后，我们在线下访谈中和创始人一起回看创业路上的关键选择。面对分歧时，他坚持了什么？这些坚持又如何影响团队做产品、服务客户的方式？我们把这些故事拍成系列短片，保留创始人自己的语气和判断。</p>
+    </div>
+    <div class="head-right">
+      <div class="studio">内容能力部署工作室</div>
+      <div class="studio-en">CONTENT CAPABILITY DEPLOYMENT STUDIO</div>
+      <div class="ver">2026.12 ｜ 创始人 IP 专项方案</div>
+    </div>
+  </header>
+  <div class="rule"></div>
+
+  <!-- GOAL -->
+  <div class="promise">
+    <div class="p-goal"><span>OUR GOAL</span><strong>打造创始人的独特魅力</strong></div>
+    <div class="p-div"></div>
+    <div class="p-text">从创始人的真实经历中<b>挖掘企业内涵</b>，用团队日常的行动讲清<b>企业的文化主张</b>。从选题到发布，全程做好<b>内容审核与风险管理</b>。</div>
+  </div>
+
+  <!-- START: FOUNDER SURVEY -->
+  <div class="start-card">
+    <div class="start-left">
+      <div class="start-head">
+        <span class="s-tag">START HERE · 第一步</span>
+        <h3>创始人信息摸排</h3>
+      </div>
+      <p>请创始人填写基本信息，列出重要经历、企业发展节点和可供参考的资料。我们据此评估账号定位，准备访谈提纲，并与企业确认哪些信息可以公开。</p>
+    </div>
+    <a class="start-link" href="https://wj.qq.com/s2/29109846/tpic" target="_blank" rel="noopener"><span class="lk">填写入口</span><span>https://wj.qq.com/s2/29109846/tpic</span></a>
+    <div class="start-qr">
+      <a href="https://wj.qq.com/s2/29109846/tpic" target="_blank" rel="noopener"><img src="data:image/png;base64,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" alt="创始人信息摸排二维码"></a>
+      <div class="cap">扫码填写</div>
+    </div>
+  </div>
+
+  <!-- ENTRY -->
+  <div class="entry">
+    <span class="entry-tag">合作启动</span>
+    <span>签署服务协议</span>
+    <span class="mini-arrow"><svg width="30" height="16" viewBox="0 0 30 16"><line x1="1" y1="8" x2="21" y2="8" stroke="#0E6B6B" stroke-width="1.8"/><path d="M20 2.5 L28 8 L20 13.5" fill="none" stroke="#0E6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span>支付前期预付款 ¥19,800</span>
+    <span class="mini-arrow"><svg width="30" height="16" viewBox="0 0 30 16"><line x1="1" y1="8" x2="21" y2="8" stroke="#0E6B6B" stroke-width="1.8"/><path d="M20 2.5 L28 8 L20 13.5" fill="none" stroke="#0E6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span>项目正式启动</span>
+    <span class="spacer"></span>
+    <span class="entry-note">¥19,800 至尊套餐含 100 条精品内容、不低于 ¥5,000 投流及真粉达成服务。预付款及退费约定详见下方付费方式。</span>
+  </div>
+
+    <!-- PHASE 01 -->
+  <section class="phase">
+    <div class="phase-head">
+      <span class="phase-tag">PHASE 01</span>
+      <h2>诊断定位</h2>
+      <span class="phase-sub">起号潜力评估（通过）→ 线下创始人访谈 → AI 智能体（北大合作）· 账号大数据模型评估</span>
+    </div>
+      <div class="cards-a">
+
+    <!-- card 1 -->
+  <div class="card">
+    <div class="card-top">
+      <span class="card-no">STEP 01</span>
+      <span class="pill">起号前必做</span>
+    </div>
+    <h3>起号潜力评估</h3>
+    <p class="desc">梳理创始人的行业经历、表达习惯和企业发展历程，找出最能体现个人判断的关键事件，列出需要补充的资料。</p>
+    <div class="loop">
+      <div class="loop-head">
+        <span class="loop-badge">创始人配合</span>
+        <span class="loop-title">资料 / 背书补齐 · 复评</span>
+      </div>
+      <div class="loop-text">创始人尽量按清单补齐资料与背书，补齐后复评；评估通过后，开启线下创始人访谈。</div>
+    </div>
+    <div class="gate"><i></i>起号潜力评估通过 → 开启线下创始人访谈</div>
+    <div class="out">
+      <div class="out-label">交付物</div>
+      <div class="out-text">起号潜力评估报告 · 资料背书补齐清单</div>
+    </div>
+  </div>
+
+        <div class="arrow"><svg width="46" height="24" viewBox="0 0 46 24"><line x1="2" y1="12" x2="33" y2="12" stroke="#0E6B6B" stroke-width="2"/><path d="M31 5.5 L43 12 L31 18.5" fill="none" stroke="#0E6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <!-- card 2 -->
+  <div class="card">
+    <div class="card-top">
+      <span class="card-no">STEP 02</span>
+      <span class="pill">线下 · 深度访谈</span>
+    </div>
+    <h3>创始人访谈</h3>
+    <p class="desc">主创与创始人面对面回顾关键决策，追问当时有哪些选择、为何这样选，以及这个决定后来怎样影响了团队。</p>
+    <ul>
+      <li>梳理创业转折、个人信念与企业文化的联系</li>
+      <li>语言样本采集，支撑后续内容生产</li>
+      <li>确认表达边界与不可触碰的禁区</li>
+    </ul>
+    <div class="out">
+      <div class="out-label">交付物</div>
+      <div class="out-text">创始人素材库 · 人物小传</div>
+    </div>
+  </div>
+
+        <div class="arrow"><svg width="46" height="24" viewBox="0 0 46 24"><line x1="2" y1="12" x2="33" y2="12" stroke="#0E6B6B" stroke-width="2"/><path d="M31 5.5 L43 12 L31 18.5" fill="none" stroke="#0E6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <!-- card 3 -->
+  <div class="card">
+    <div class="card-top">
+      <span class="card-no">STEP 03</span>
+      <span class="pill">北大合作 · 内部智能体</span>
+    </div>
+    <h3>AI 智能体 · 账号大数据模型评估</h3>
+    <p class="desc">创始人访谈完成后，依托北大合作的 AI 智能体，对创始人账号进行大数据模型评估，为其定位专属 IP 模型。</p>
+    <ul>
+      <li>账号数据扫描与个人标签提取</li>
+      <li>人物特质 · 表达风格 · 企业文化主张</li>
+      <li>明确「以谁的身份、讲什么、为谁创造价值」</li>
+    </ul>
+    <div class="out">
+      <div class="out-label">交付物</div>
+      <div class="out-text">创始人 IP 模型定位报告</div>
+    </div>
+  </div>
+
+    </div>
+  </section>
+
+  
+<!-- PHASE 02 -->
+  <section class="phase">
+    <div class="phase-head">
+      <span class="phase-tag">PHASE 02</span>
+      <h2>内容策划与制作</h2>
+      <span class="phase-sub">从创始人的亲身经历出发，把企业文化拍成看得见的细节</span>
+    </div>
+    <div class="panel">
+      <div class="steps-b">
+
+        <div class="mini">
+          <div class="m-no">1</div>
+          <h3>人物特质</h3>
+          <p>从访谈原话中找出最能体现创始人性格与判断的片段。</p>
+        </div>
+        <div class="arrow"><svg width="34" height="20" viewBox="0 0 34 20"><line x1="2" y1="10" x2="24" y2="10" stroke="#0E6B6B" stroke-width="1.8"/><path d="M22 4.5 L31 10 L22 15.5" fill="none" stroke="#0E6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <div class="mini">
+          <div class="m-no">2</div>
+          <h3>企业内涵</h3>
+          <p>回看企业发展中的关键选择，梳理团队始终坚持的做事原则。</p>
+        </div>
+        <div class="arrow"><svg width="34" height="20" viewBox="0 0 34 20"><line x1="2" y1="10" x2="24" y2="10" stroke="#0E6B6B" stroke-width="1.8"/><path d="M22 4.5 L31 10 L22 15.5" fill="none" stroke="#0E6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <div class="mini">
+          <div class="m-no">3</div>
+          <h3>文化主张</h3>
+          <p>用产品细节、服务过程和团队习惯，讲清这些原则如何落到日常。</p>
+        </div>
+        <div class="arrow"><svg width="34" height="20" viewBox="0 0 34 20"><line x1="2" y1="10" x2="24" y2="10" stroke="#0E6B6B" stroke-width="1.8"/><path d="M22 4.5 L31 10 L22 15.5" fill="none" stroke="#0E6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <div class="mini">
+          <div class="m-no">4</div>
+          <h3>系列选题</h3>
+          <p>围绕创业经历、行业判断和团队故事规划栏目，每条回答一个问题。</p>
+        </div>
+        <div class="arrow"><svg width="34" height="20" viewBox="0 0 34 20"><line x1="2" y1="10" x2="24" y2="10" stroke="#0E6B6B" stroke-width="1.8"/><path d="M22 4.5 L31 10 L22 15.5" fill="none" stroke="#0E6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <div class="mini">
+          <div class="m-no">5</div>
+          <h3>脚本打磨</h3>
+          <p>保留创始人惯用的说法，标注需要核实的事实和需要授权的素材。</p>
+        </div>
+        <div class="arrow"><svg width="34" height="20" viewBox="0 0 34 20"><line x1="2" y1="10" x2="24" y2="10" stroke="#0E6B6B" stroke-width="1.8"/><path d="M22 4.5 L31 10 L22 15.5" fill="none" stroke="#0E6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <div class="mini go">
+          <span class="go-badge">送审</span>
+          <div class="m-no">6</div>
+          <h3>拍摄剪辑</h3>
+          <p>结合人物口述和工作现场完成初剪，连同标题、封面和字幕一起送审。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHASE 03 -->
+  <section class="phase">
+    <div class="phase-head">
+      <span class="phase-tag">PHASE 03</span>
+      <h2>内容审核与风控管理</h2>
+      <span class="phase-sub">明确谁来核实、谁来确认，以及遇到争议时如何处理</span>
+    </div>
+    <div class="cards-c">
+
+      <div class="card chan">
+        <div class="card-top">
+          <span class="card-no">STEP 04</span>
+          <span class="pill dark">发布前 · 内容审核</span>
+        </div>
+        <h3>核实事实，确认表达</h3>
+        <p class="desc">从选题到成片分阶段审核，既保留创始人的原意，也让企业确认对外发布的内容。</p>
+        <ul>
+          <li>选题时划定公开范围，排除商业机密和个人隐私</li>
+          <li>脚本逐项核对时间、数字、人物引语及素材授权</li>
+          <li>成片核对剪辑语境、标题、封面和字幕，由企业指定负责人确认</li>
+        </ul>
+        <div class="kv"><span>选题初审</span><span>脚本核实</span><span>成片确认</span></div>
+        <div class="out">
+          <div class="out-label">交付物</div>
+          <div class="out-text">内容审核清单 · 定稿确认记录</div>
+        </div>
+      </div>
+
+      <div class="card chan">
+        <div class="card-top">
+          <span class="card-no">STEP 05</span>
+          <span class="pill dark">发布前后 · 风险管理</span>
+        </div>
+        <h3>识别风险，处理争议</h3>
+        <p class="desc">提前梳理容易引发误解的话题。发布后如有质疑，先核实原始材料，再与企业确认回应方式。</p>
+        <ul>
+          <li>对涉及客户、合作伙伴及未公开业务的内容单独复核</li>
+          <li>遇到事实争议，保留原始记录并通知企业指定负责人</li>
+          <li>根据核实结果决定是否补充说明、更正或下架，并记录处理结果</li>
+        </ul>
+        <div class="kv"><span>风险识别</span><span>争议核查</span><span>处理记录</span></div>
+        <div class="out">
+          <div class="out-label">交付物</div>
+          <div class="out-text">敏感事项清单 · 争议处理记录</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="skip-note">
+      <span class="skip-tag">发布原则</span>
+      <span>事实存疑、授权不清或尚未得到企业确认的内容暂缓发布。定稿后如有实质性修改，重新送审。</span>
+    </div>
+  </section>
+
+  <!-- PHASE 04 -->
+  <section class="phase">
+    <div class="phase-head">
+      <span class="phase-tag">PHASE 04</span>
+      <h2>内容发布与复盘</h2>
+      <span class="phase-sub">关注观众记住了创始人的哪些特点，怎样理解企业的文化主张</span>
+    </div>
+    <div class="result">
+      <div class="result-left">
+        <div class="r-tag">AFTER LAUNCH</div>
+        <h2>听取反馈，调整选题</h2>
+        <p>从评论和提问中了解观众的真实感受</p>
+      </div>
+      <div class="result-flow">
+        <div class="r-chip">按计划发布<small>使用已确认的版本</small></div>
+        <div class="arrow"><svg width="30" height="18" viewBox="0 0 30 18"><line x1="2" y1="9" x2="21" y2="9" stroke="#8FD3CF" stroke-width="1.8"/><path d="M19 3.5 L27 9 L19 14.5" fill="none" stroke="#8FD3CF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="r-chip">整理反馈<small>归纳共鸣与疑问</small></div>
+      </div>
+      <div class="result-divider"></div>
+      <div class="share-block">
+        <div class="gsv-mini">
+          <span class="gm-tag">下一期选题</span>
+          <span class="gm-txt"><b>观众记住了哪句话？哪些决定还没讲清楚？</b><br>把反复出现的问题带回访谈，邀请创始人讲述背后的考虑，并把容易引起误解的表述列入下一轮审核清单。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGE -->
+  <section class="phase">
+    <div class="phase-head">
+      <span class="phase-tag">PACKAGE</span>
+      <h2>19800 至尊套餐</h2>
+      <span class="phase-sub">一次配齐 100 条精品内容 + 涨粉包真粉达成</span>
+    </div>
+    <div class="pkg-grid">
+      <div class="pkg-main">
+        <div class="pkg-top">
+          <div class="pkg-name">至尊套餐<span>¥19,800</span></div>
+          <div class="pkg-market">总价值 5.5W+ · <b>3.6 折（不到 4 折）</b></div>
+        </div>
+        <div class="pkg-items">
+          <div class="pi">
+            <div class="pi-no">01</div>
+            <div>
+              <div class="pi-title">创始人 AIGC 短剧 · 1 部<span class="pi-val">市场价值 ¥20,000</span></div>
+              <div class="pi-desc">保底 10 条 AI 故事短片，每条 2–3 分钟</div>
+            </div>
+          </div>
+          <div class="pi">
+            <div class="pi-no">02</div>
+            <div>
+              <div class="pi-title">精品口播 · 不少于 60 条<span class="pi-val">市场价值 ¥20,000+</span></div>
+              <div class="pi-desc">传递个人价值观与生活方式，单条 30 秒</div>
+            </div>
+          </div>
+          <div class="pi">
+            <div class="pi-no">03</div>
+            <div>
+              <div class="pi-title">产业视频与社交荣誉 · 不少于 30 条<span class="pi-val">价值 ¥10,000</span></div>
+              <div class="pi-desc">产业内容 + 社交荣誉背书，单条 30 秒</div>
+            </div>
+          </div>
+          <div class="pi">
+            <div class="pi-no">04</div>
+            <div>
+              <div class="pi-title">投流投入<span class="pi-val">含不低于 ¥5,000</span></div>
+              <div class="pi-desc">套餐已包含不低于 ¥5,000 的投流费用，不另收费</div>
+            </div>
+          </div>
+        </div>
+        <div class="pkg-total">合计 <b>100 条精品内容 + 不低于 ¥5,000 投流</b> · 总价值 5.5W+，套餐价 ¥19,800 折合 3.6 折</div>
+      </div>
+
+      <div class="pkg-side">
+        <div class="g-head"><span class="g-badge">涨粉协议</span><b>真粉达成</b></div>
+        <div class="g-quote">按 60 天内的实际涨粉数量执行退费约定</div>
+        <div class="g-kpi">
+          <div><span>周期</span><b>60 天</b></div>
+          <div><span>目标</span><b>5W 粉</b></div>
+          <div><span>单粉价格</span><b>¥0.4</b></div>
+        </div>
+        <div class="g-tiers">
+          <div class="tier"><span>达成 4W–5W</span><b>退 20% · ¥3,960</b></div>
+          <div class="tier"><span>达成 3W–4W</span><b>退 30% · ¥5,940</b></div>
+          <div class="tier full"><span>低于 3W</span><b>全额退 · ¥19,800</b></div>
+        </div>
+        <div class="g-note">只做真粉：内容力驱动，不买粉、不刷量；单粉价格按 5W 粉目标折算，¥19,800 ÷ 50,000 ≈ ¥0.4 / 粉；未达成按档退费，写进《涨粉协议》</div>
+      </div>
+    </div>
+    <div class="addon"><span class="addon-tag">另计</span><span>基础服务费 <b>+¥2,000</b>：基础开店 + 公众号、企业微信绑定、小程序、上架等</span></div>
+    <div class="sincerity">
+      <span class="sin-tag">诚意承诺</span>
+      <span>100 条精品内容按条交付 · 含不低于 ¥5,000 投流、不另收费 · 真粉未达成按档退费，写进《涨粉协议》</span>
+    </div>
+  </section>
+
+  <!-- FEE RAIL -->
+  <div class="fee">
+    <div class="fee-title">付费方式 · PAYMENT</div>
+    <div class="rail">
+      <div class="rail-line"><div class="fill"></div></div>
+      <div class="rail-mid">预付款启动 · 后期 GSV 分润</div>
+      <div class="rail-inner">
+        <div class="node left">
+          <div class="dot">①</div>
+          <span class="n-tag">前期 · 启动时支付</span>
+          <div class="n-title">前期预付款 ¥19,800</div>
+          <div class="n-text">套餐含 100 条精品内容、不低于 ¥5,000 投流及真粉达成服务。<br>若未实现销售变现且合作终止，预付款不返还。<br>涨粉未达标的退费按《涨粉协议》执行。</div>
+        </div>
+        <div class="rail-gap"></div>
+        <div class="node right">
+          <div class="dot">②</div>
+          <span class="n-tag">后期 · 按月结算</span>
+          <div class="n-title">GSV 分润 10%</div>
+          <div class="n-text">后期小店的 GSV，我们分成 10%，按月结算；<br>GSV = 实际支付销售额，扣除退货；<br>后期含直播间策划、话术分析等，<br>具体内容可在涨粉陪跑周期结束后再细聊。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footnote">
+    <span><b>服务说明</b>　不买粉、不刷量。基础服务费 2,000 元另计。店铺、直播及达人分销等配套服务的具体范围、分成比例、结算周期与佣金安排，以双方确认的服务清单、合同及平台规则为准。</span>
+    <span>松见 ｜ 创始人 IP 专项方案</span>
+  </div>
+
+</div>
+<script>
+  (function(){
+    var page = document.getElementById('page');
+    function fit(){
+      var w = document.documentElement.clientWidth || 1600;
+      var sc = Math.min(1, w / 1600);
+      page.style.transformOrigin = 'top left';
+      page.style.transform = 'scale(' + sc + ')';
+      page.style.marginLeft = Math.max(0, (w - 1600 * sc) / 2) + 'px';
+      document.body.style.width = w + 'px';
+      document.body.style.height = Math.ceil(page.offsetHeight * sc) + 'px';
+      document.body.style.overflowX = 'hidden';
+      document.documentElement.setAttribute('data-page-h', Math.ceil(page.getBoundingClientRect().height));
+    }
+    window.addEventListener('resize', fit);
+    fit();
+    window.addEventListener('load', fit);
+  })();
+</script>
+</body>
+</html>
